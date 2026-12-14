@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a handoff note for picking up work on a different machine (or a fresh Claude Code session generally) — conversation memory is per-machine and doesn't travel with `git`, so this file, plus `docs/reference/PIPELINE.md` and the Unit 5 doc it produced, are what actually carry context forward. As of this writing, `master` has just absorbed two merged PRs: the authoring pipeline itself and a full draft of Unit 5 (Customize Record Page Components and Fields). Nothing in Unit 5 has been executed against a live org yet — it's a reviewed draft with two intentional open placeholders and a mandatory browser step that hasn't happened. The next session's job is Stage 4 of the pipeline: run the browser steps, run the commands, paste results back, fill in what's unknown until execution.
+This is a handoff note for picking up work on a different machine (or a fresh coding-assistant session generally) — conversation memory is per-machine and doesn't travel with `git`, so this file, plus `docs/reference/PIPELINE.md` and the Unit 5 doc it produced, are what actually carry context forward. As of this writing, `master` has just absorbed two merged PRs: the authoring pipeline itself and a full draft of Unit 5 (Customize Record Page Components and Fields). Nothing in Unit 5 has been executed against a live org yet — it's a reviewed draft with two intentional open placeholders and a mandatory browser step that hasn't happened. The next session's job is Stage 4 of the pipeline: run the browser steps, run the commands, paste results back, fill in what's unknown until execution.
 
 ---
 
